@@ -1,0 +1,345 @@
+.product-details-page {
+    padding: var(--spacing-xl) 0 var(--spacing-3xl);
+    background-color: var(--white);
+}
+
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: var(--spacing-xl);
+    font-size: 0.875rem;
+    color: var(--gray);
+}
+
+.breadcrumbs a {
+    color: var(--gray-dark);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.breadcrumbs a:hover {
+    color: var(--primary);
+}
+
+.breadcrumbs svg {
+    font-size: 0.75rem;
+    color: var(--gray-light);
+}
+
+.product-details-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: var(--spacing-3xl);
+    margin-bottom: var(--spacing-3xl);
+}
+
+/* Gallery Styles */
+.product-gallery {
+    position: sticky;
+    top: 100px;
+}
+
+.main-image-wrapper {
+    position: relative;
+    background-color: #f9fafb;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    aspect-ratio: 1 / 1.1;
+    border: 1px solid var(--gray-lighter);
+}
+
+.main-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: var(--spacing-xl);
+}
+
+.sale-pill {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: var(--error);
+    color: var(--white);
+    padding: 6px 14px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    border-radius: var(--radius-sm);
+    letter-spacing: 1px;
+}
+
+.thumbnail-grid {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.thumb-btn {
+    width: 100px;
+    height: 100px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 2px solid transparent;
+    background: var(--gray-lighter);
+    cursor: pointer;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.thumb-btn.active {
+    border-color: var(--primary);
+    background: var(--white);
+}
+
+.thumb-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+}
+
+/* Info Section Styles */
+.product-core-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-label {
+    color: var(--primary);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.product-main-title {
+    font-size: 2.75rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: var(--spacing-md);
+    color: var(--dark);
+}
+
+.ratings-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--gray-lighter);
+}
+
+.star-rating {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.star {
+    color: var(--gray-light);
+    font-size: 1.125rem;
+}
+
+.star.filled {
+    color: #fbbf24;
+    fill: #fbbf24;
+}
+
+.rating-count {
+    margin-left: 10px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray);
+}
+
+.stock-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--gray-dark);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.status-dot.online {
+    background-color: var(--success);
+    box-shadow: 0 0 8px var(--success);
+}
+
+.status-dot.offline {
+    background-color: var(--error);
+}
+
+.price-tag-large {
+    margin-bottom: var(--spacing-lg);
+}
+
+.price-tag-large .current {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.price-tag-large .original {
+    font-size: 1.25rem;
+    color: var(--gray);
+    text-decoration: line-through;
+    margin-left: 12px;
+}
+
+.description-text {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--gray-dark);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Purchase Controls */
+.purchase-controls {
+    background-color: #f9fafb;
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-xl);
+    margin-bottom: var(--spacing-xl);
+    border: 1px solid var(--gray-lighter);
+}
+
+.quantity-box {
+    margin-bottom: var(--spacing-lg);
+}
+
+.control-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-bottom: 10px;
+}
+
+.quantity-input-group {
+    display: inline-flex;
+    align-items: center;
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.qty-btn {
+    padding: 10px 15px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--dark);
+    transition: background 0.2s;
+}
+
+.qty-btn:hover {
+    background-color: var(--gray-lighter);
+}
+
+.qty-val {
+    min-width: 40px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.action-buttons-group {
+    display: flex;
+    gap: 12px;
+}
+
+.add-cart-btn {
+    flex: 1;
+    border-radius: var(--radius-md);
+}
+
+.wishlist-btn {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gray-light);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    color: var(--gray-dark);
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.wishlist-btn:hover {
+    border-color: var(--dark);
+    color: var(--error);
+}
+
+.product-trust-tags {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: var(--spacing-xl);
+}
+
+.trust-tag {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--gray);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.trust-tag .icon {
+    color: var(--success);
+}
+
+.product-specs-lite {
+    background-color: var(--white);
+    border-top: 1px solid var(--gray-lighter);
+    padding-top: var(--spacing-md);
+}
+
+.spec-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 4px;
+    font-size: 0.875rem;
+}
+
+.spec-label {
+    font-weight: 700;
+    color: var(--dark);
+    width: 50px;
+}
+
+.spec-value {
+    color: var(--gray);
+}
+
+@media (max-width: 992px) {
+    .product-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-gallery {
+        position: static;
+    }
+}
+
+@media (max-width: 640px) {
+    .product-main-title {
+        font-size: 2rem;
+    }
+}
